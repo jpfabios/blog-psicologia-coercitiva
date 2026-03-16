@@ -1,5 +1,7 @@
 # El Triunfo de la Evidencia sobre la Microbiota de las Ideas Mágicas
 
+![Científico y Evidencia](../assets/blog_header_microbiota_ideas.png)
+
 La historia de la medicina no es, como nos gusta imaginar en los folletos de las facultades, una ascensión gloriosa y limpia hacia el conocimiento. Es, más bien, una ración de bar mal digerida, una sucesión de tropiezos, dogmas inamovibles y una lucha constante contra esa microbiota de las ideas mágicas que infecta el juicio de pacientes y doctores por igual. 
 
 Durante siglos, la humanidad no ha buscado la curación, sino el alivio psicológico de "hacer algo", aunque ese algo consistiera en desangrar a un presidente o beber agua con memoria de cebolla. La transición de la medicina basada en la autoridad hacia la medicina basada en la evidencia (EBM) es la crónica de cómo aprendimos a desconfiar de nuestros propios sentidos para abrazar el rigor del dato frío.
