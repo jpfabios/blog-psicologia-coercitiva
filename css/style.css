@@ -1,0 +1,76 @@
+/* CSS para el Blog de Psicología Coercitiva - Tono Clínico Premium */
+:root {
+    --primary-navy: #002B5B;
+    --background-cream: #F9F7F2;
+    --text-slate: #2D3748;
+    --accent-gold: #C5A059;
+    --medical-gray: #E2E8F0;
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--background-cream);
+    color: var(--text-slate);
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    margin: 0;
+}
+
+header {
+    background: var(--primary-navy);
+    color: white;
+    padding: 2rem 5%;
+    border-bottom: 4px solid var(--accent-gold);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 5%;
+}
+
+article {
+    background: white;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-serif);
+    color: var(--primary-navy);
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+/* Tablas de Evaluación Estilo Clínico */
+.evaluation-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background: var(--medical-gray);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.evaluation-table th {
+    background: var(--primary-navy);
+    color: white;
+    padding: 1rem;
+    text-align: left;
+}
+
+.evaluation-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #cbd5e0;
+}
+
+.newsletter-box {
+    background: var(--medical-gray);
+    padding: 2rem;
+    border-left: 5px solid var(--primary-navy);
+    margin-top: 4rem;
+}

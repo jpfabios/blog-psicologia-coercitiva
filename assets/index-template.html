@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Psicología Coercitiva y Sectas | Análisis y Apoyo Familiar</title>
+    <meta name="description" content="Recursos profesionales sobre sectas, pseudoterapias y psicología coercitiva. Basado en evidencia científica y clínica.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: var(--background-cream);">
+    <header>
+        <div class="header-content" style="max-width: 900px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+            <div class="logo" style="font-family: var(--font-serif); font-size: 1.8rem; letter-spacing: -0.5px;">Psicología Crítica</div>
+            <nav>
+                <a href="#" style="color: white; text-decoration: none; margin-left: 20px; font-weight: 500;">Análisis BITE</a>
+                <a href="#" style="color: white; text-decoration: none; margin-left: 20px; font-weight: 500;">Herramientas</a>
+                <a href="#" style="color: white; text-decoration: none; margin-left: 20px; font-weight: 500;">Pseudoterapias</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="text-align: center; margin-bottom: 4rem;">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Investigación y Apoyo en Dinámicas Coercitivas</h1>
+            <p style="font-size: 1.25rem; color: var(--text-slate); max-width: 700px; margin: 0 auto;">Un espacio dedicado al análisis científico-clínico de la persuasión coercitiva y la recuperación de la identidad.</p>
+        </section>
+
+        <div id="posts-list" style="display: grid; gap: 2rem;">
+            <!-- Los artículos se inyectarán aquí dinámicamente o vía script -->
+            {{posts_list}}
+        </div>
+
+        <section class="newsletter-box">
+            <h3>Newsletter de Alerta y Apoyo</h3>
+            <p>Mantente actualizado con los últimos análisis de grupos coercitivos y metodologías de intervención familiar.</p>
+            <form style="display: flex; gap: 10px; margin-top: 1.5rem;">
+                <input type="email" placeholder="Tu email" style="padding: 1rem; border: 1px solid #cbd5e0; border-radius: 4px; flex-grow: 1;">
+                <button type="submit" style="background: var(--primary-navy); color: white; border: none; padding: 1rem 2rem; border-radius: 4px; cursor: pointer; font-weight: 600;">Unirme a la red</button>
+            </form>
+        </section>
+    </main>
+
+    <footer style="background: #1a202c; color: #a0aec0; padding: 4rem 5%; margin-top: 6rem; text-align: center; font-size: 0.9rem;">
+        <div style="max-width: 900px; margin: 0 auto;">
+            <p style="margin-bottom: 1rem;">Blog de Psicología y Sectas - El conocimiento es la primera línea de defensa.</p>
+            <p>&copy; 2026 Desarrollado para profesionales y familias afectadas.</p>
+        </div>
+    </footer>
+</body>
+</html>
